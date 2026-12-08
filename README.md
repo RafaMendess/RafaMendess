@@ -39,18 +39,23 @@
 ## 🚀 Projetos em Destaque
 
 <div align="center">
+
   <a href="https://github.com/RafaMendess/barber-connect">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RafaMendess&repo=barber-connect&theme=radical&hide_border=true" />
+    <img src="https://opengraph.githubassets.com/1/RafaMendess/barber-connect" width="400" alt="Barber Connect" />
   </a>
+
   <a href="https://github.com/RafaMendess/Calculadora">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RafaMendess&repo=Calculadora&theme=radical&hide_border=true" />
+    <img src="https://opengraph.githubassets.com/1/RafaMendess/Calculadora" width="400" alt="Calculadora" />
   </a>
+
   <a href="https://github.com/RafaMendess/GerenciadorEstacionamento">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RafaMendess&repo=GerenciadorEstacionamento&theme=radical&hide_border=true" />
+    <img src="https://opengraph.githubassets.com/1/RafaMendess/GerenciadorEstacionamento" width="400" alt="Gerenciador de Estacionamento" />
   </a>
+
   <a href="https://github.com/RafaMendess/HotelParaPets">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RafaMendess&repo=HotelParaPets&theme=radical&hide_border=true" />
+    <img src="https://opengraph.githubassets.com/1/RafaMendess/HotelParaPets" width="400" alt="Hotel Para Pets" />
   </a>
+
 </div>
 
 ---
@@ -68,8 +73,12 @@
 ## 🌟 Estatísticas
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RafaMendess&theme=radical&show_icons=true&hide_border=true&custom_title=Estatísticas+do+Rafael" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaMendess&layout=donut&theme=radical&hide_border=true" />
+  <a href="https://github.com/RafaMendess">
+    <img src="https://img.shields.io/badge/GitHub-RafaMendess-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/RafaMendess?tab=repositories">
+    <img src="https://img.shields.io/badge/Meus-Repositórios-00A6D6?style=for-the-badge&logo=github" />
+  </a>
 </div>
 
 ---
@@ -84,8 +93,14 @@
 ## 📈 Atividades recentes
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RafaMendess&theme=radical&hide_border=true" />
+  <a href="https://github.com/RafaMendess">
+    <img src="https://img.shields.io/badge/Ver%20minhas%20contribuições-GitHub-00E0FF?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </div>
+
+<p align="center">
+  Acompanhe meu histórico de contribuições, commits e atividades diretamente no meu perfil do GitHub.
+</p>
 
 ---
 
